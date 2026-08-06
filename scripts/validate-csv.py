@@ -14,6 +14,8 @@ import csv
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO_ROOT / "src" / "ui-ux-pro-max" / "data"
 
